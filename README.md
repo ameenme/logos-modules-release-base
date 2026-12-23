@@ -1,3 +1,15 @@
+# Build mirror - do not add this catalog
+
+This repository only builds release packages. The canonical catalog
+for Basecamp users is:
+
+https://raw.githubusercontent.com/aegonmyy/logos-modules-release-base/main/logos-repo.json
+
+Packages built here are copied to that catalog. Do not add this
+repository as a package source; its index is not the published one.
+
+---
+
 # logos-modules-release-base
 
 A **fork-me** starting point for running your own Logos module catalog.

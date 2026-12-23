@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "name": "osm-modules",
-  "displayName": "OSM Distribution Modules",
-  "description": "LP-0018 OpenStreetMap distribution modules for Logos: registry SDK + Basecamp app",
+  "name": "osm-modules-build-mirror",
+  "displayName": "OSM Modules (build mirror, do not add)",
+  "description": "Build mirror only. The canonical catalog to add in Basecamp is https://raw.githubusercontent.com/aegonmyy/logos-modules-release-base/main/logos-repo.json",
   "homepage": "https://github.com/aegonmyy/logos-osm",
   "indexUrl": "https://github.com/ameenme/logos-modules-release-base/releases/download/index/index.json",
   "trustedSigners": []
